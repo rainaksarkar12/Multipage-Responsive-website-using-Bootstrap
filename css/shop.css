@@ -1,0 +1,452 @@
+@font-face {
+    font-family: "Kinghood";
+    src: url("../font/Kinghood.ttf");
+}
+
+@font-face {
+    font-family: "Caramello";
+    src: url("../font/Caramello Free.ttf");
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Kinghood", serif;
+    color: #222;
+    background: #ffffff;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+.section_padding {
+    padding: 70px 0;
+}
+
+h1,
+h2,
+h3 {
+    text-transform: uppercase;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+/* Navbar */
+
+.nail_nav {
+    background: #f8f5f1;
+    padding: 0;
+    border-bottom: 1px solid #d8cec7;
+}
+
+.nail_container {
+    max-width: 1320px;
+    min-height: 82px;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.nail_logo {
+    padding: 0;
+    margin-right: 85px;
+}
+
+.nail_logo img {
+    width: 62px;
+    height: 23px;
+    object-fit: contain;
+}
+
+.nail_collapse {
+    justify-content: space-between;
+}
+
+.nail_menu .nav-item {
+    margin-right: 55px;
+}
+
+.nail_menu .nav-link {
+    color: #222;
+    font-size: 14px;
+    padding: 31px 0;
+    transition: all 0.3s ease;
+}
+
+.nail_menu .nav-link:hover,
+.nail_menu .nav_current {
+    color: #c56f5c;
+}
+
+.nail_menu .nav_current i {
+    color: #c56f5c;
+    font-size: 12px;
+    margin-right: 6px;
+}
+
+.nav_right {
+    display: flex;
+    align-items: center;
+}
+
+.phone {
+    color: #222;
+    font-size: 18px;
+    margin-right: 48px;
+}
+
+.nav_icon {
+    color: #222;
+    font-size: 17px;
+    margin-right: 32px;
+}
+
+.touch_btn {
+    color: #222;
+    font-size: 14px;
+    margin-left: 25px;
+}
+
+.phone:hover,
+.nav_icon:hover,
+.touch_btn:hover {
+    color: #c56f5c;
+}
+
+/* Inner Hero */
+
+.inner_hero {
+    position: relative;
+    background: linear-gradient(#f4cdbf 0%, #ffffff 100%);
+    padding: 90px 0;
+}
+
+.inner_hero h1 {
+    font-size: 48px;
+}
+
+.inner_hero p {
+    font-size: 15px;
+}
+
+.logo_img {
+    position: absolute;
+    left: 0;
+    bottom: -70px;
+    height: 100px;
+}
+
+.logo_img img {
+    width: 180px;
+
+}
+
+/* Shop */
+
+.shop_section {
+    background: #ffffff;
+    padding: 90px 0 70px;
+}
+
+.shop_section h2 {
+    font-size: 44px;
+    margin-bottom: 30px;
+}
+
+/* product */
+
+.product_box {
+    margin-bottom: 65px;
+}
+.product_box p{
+    font-size: 23px;
+}
+
+.product_box p span{
+      color: #b27b68;
+}
+
+.product_img {
+    overflow: hidden;
+    width: 420px;
+    height: 300px;
+    margin: auto;
+}
+
+.product_img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.4s ease;
+    padding-bottom: 20px;
+}
+
+.product_box:hover .product_img img {
+    transform: scale(1.06);
+}
+
+.product_content {
+    padding-top: 18px;
+}
+
+.product_title_row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.product_title_row h3 {
+    font-size: 2px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+    max-width: 50%;
+}
+
+
+
+.product_icons {
+    display: flex;
+     justify-content:flex-end;
+}
+
+.product_icons a {
+    width: 42px;
+    height: 42px;
+    border: 1px solid #e5ded9;
+    border-radius: 50%;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+    transition: all 0.3s ease;
+}
+
+.product_icons a:hover {
+    background: #c56f5c;
+    border-color: #c56f5c;
+    color: #ffffff;
+}
+
+.product_content p {
+    font-size: 22px;
+    color: #b27b68;
+    margin-bottom: 0;
+}
+
+.product_content del {
+    color: #777;
+    margin-right: 8px;
+}
+
+/* Instagram */
+
+.instagram_section {
+    padding: 70px 0;
+    background: #ffffff;
+}
+
+.instagram_text {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.instagram_text h2 {
+    font-family: "Caramello", cursive;
+    font-size: 80px;
+    color: #e67c5b;
+    text-transform: capitalize;
+    margin-bottom: 0;
+}
+
+.instagram_text span {
+    font-size: 34px;
+}
+
+/* Footer */
+
+.footer_section {
+    background: #eee8e4;
+    padding: 70px 0 45px;
+}
+
+.footer_section .row {
+    padding-bottom: 70px;
+}
+
+.footer_section h4 {
+    font-size: 20px;
+    font-weight: 400;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+.footer_section p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+    margin-bottom: 35px;
+}
+
+.footer_section p span {
+    display: block;
+}
+
+.footer_section ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.footer_section ul li {
+    display: inline-block;
+    margin-right: 12px;
+}
+
+.footer_section ul li a {
+    font-size: 14px;
+    color: #e67c5b;
+    text-decoration: none;
+}
+
+.footer_bottom {
+    border-top: 1px solid #cfc5bf;
+    padding-top: 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+     color: #222;
+}
+
+.footer_bottom p {
+    margin-bottom: 0;
+    font-size: 20px;
+    color: #222;
+}
+
+.footer_menu {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0;
+}
+
+.footer_menu li {
+    margin-left: 42px;
+    margin-right: 0;
+}
+
+.footer_menu li a {
+     color: #222;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+    .nail_nav {
+        padding: 15px 0;
+    }
+
+    .nail_container {
+        min-height: auto;
+    }
+
+    .nail_toggle {
+        border: none;
+    }
+
+    .nail_toggle:focus {
+        box-shadow: none;
+    }
+
+    .nail_collapse {
+        padding-top: 20px;
+    }
+
+    .nail_menu .nav-item {
+        margin-right: 0;
+    }
+
+    .nail_menu .nav-link {
+        padding: 12px 0;
+    }
+
+    .nav_right {
+        display: block;
+        padding-top: 15px;
+    }
+
+    .phone,
+    .nav_icon,
+    .touch_btn {
+        display: block;
+        margin: 0 0 15px;
+    }
+
+    .product_img img {
+        height: 250px;
+    }
+
+    .footer_bottom {
+        display: block;
+        text-align: center;
+    }
+
+    .footer_menu {
+        justify-content: center;
+        margin-top: 25px;
+        flex-wrap: wrap;
+    }
+
+    .footer_menu li {
+        margin: 8px 15px;
+    }
+}
+
+@media (max-width: 767px) {
+    .instagram_text {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .instagram_text span {
+        margin-top: 15px;
+    }
+
+    .footer_section {
+        text-align: center;
+    }
+}
+
+@media (max-width: 575px) {
+    .inner_hero h1 {
+        font-size: 36px;
+    }
+
+    .shop_section h2 {
+        font-size: 34px;
+    }
+
+    .product_box h3 {
+        font-size: 20px;
+    }
+
+    .instagram_text h2 {
+        font-size: 50px;
+    }
+
+    .instagram_text span {
+        font-size: 24px;
+    }
+}
